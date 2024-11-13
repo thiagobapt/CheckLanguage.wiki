@@ -17,7 +17,7 @@ The Else Statement is optional.
 
 Here are some examples of an If Statement:
 
-`
+```
 var a = 10;
 var b = 2;
 
@@ -31,4 +31,4 @@ if(a == (b * 5)) {
   printLn("b is 5x smaller than a")
 }
 
-`
+```
