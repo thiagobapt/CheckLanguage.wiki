@@ -6,6 +6,11 @@ Names must start with a letter and can only contain letters, numbers and undersc
 
 ## Variable declaration and assignement
 
+There currently are 3 types in Check Lang, those being:
+* Number
+* String
+* Boolean
+
 Variables are declared following this syntax `"var" name "=" expression ";"`. For example: `var example = 1;` or using an expression `var example = 2 * (3 - 4);`
 
 You can assign a new value to a variable following this syntax `name "=" expression ";"`. For example `example = 2;` or using an expression `var example = 10 + (2 * 3);`
@@ -32,3 +37,15 @@ if(a == (b * 5)) {
 }
 
 ```
+
+The output of this code is:
+
+```
+a is bigger than b
+b is 5x smaller than a
+```
+
+## While Loop
+
+A While Loop follows this syntax: `"while" "(" condition ")" "{" code "}"`.
+
