@@ -6,14 +6,47 @@ Names must start with a letter and can only contain letters, numbers and undersc
 
 ## Variable declaration and assignement
 
-There currently are 3 types in Check Lang, those being:
+There currently are 4 types in Check Lang, those being:
 * Number
 * String
 * Boolean
+* Array
 
 Variables are declared following this syntax `"var" name "=" expression ";"`. For example: `var example = 1;` or using an expression `var example = 2 * (3 - 4);`
 
 You can assign a new value to a variable following this syntax `name "=" expression ";"`. For example `example = 2;` or using an expression `var example = 10 + (2 * 3);`
+
+Arrays are defined using square brackets, like so: `var arr = [1, 2, 3];`
+
+## Conditions
+
+A condition follows this syntax: `expression ( logic_operator expression )`.
+
+The expression, must result in a boolean value. Some examples of a condition are:
+
+```
+value1 > value2
+value1 / value2 < value3
+( value1 < value2 ) && ( value1 > value3)
+```
+
+Here are the logic operators for this language:
+* `==`
+  * Equals
+* `!=`
+  * Not Equals
+* `<`
+  * Less than
+* `<=`
+  * Less than or equals
+* `>`
+  * Greater than
+* `>=`
+  * Greater than or equals
+* `||`
+  * Or
+* `&&`
+  * And
 
 ## If statements
 
