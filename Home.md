@@ -82,3 +82,20 @@ b is 5x smaller than a
 
 A While Loop follows this syntax: `"while" "(" condition ")" "{" code "}"`.
 
+Here's an example of a while loop:
+
+```
+var isBiggerThan10 = false;
+var index = 0;
+
+while(isBiggerThan10 != true) {
+
+ index = index + 1;
+
+ if(index > 10) {
+  isBiggerThan10 = true;
+  printLn("The index is: ", index);
+ }
+
+}
+```
