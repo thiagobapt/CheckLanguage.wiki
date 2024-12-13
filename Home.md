@@ -18,6 +18,40 @@ You can assign a new value to a variable following this syntax `name "=" express
 
 Arrays are defined using square brackets, like so: `var arr = [1, 2, 3];`
 
+## Arrays
+
+Arrays are not typed in Check Lang, they can have elements of multiple types inside of them.
+
+You can access an index of an array with following this syntax: `( name | array ){ "[" expression "]" }`
+
+Indexes in this language are "0" based.
+
+Some examples are:
+
+```
+[1, 2, 3][0]; /* Gets the value "1" */
+
+var arr = [4, 5, 6];
+arr[1]; /* Gets the value "5" */
+
+var 2D_Arr = [[1, 2], [3, 4]];
+2D_Arr[1]; /* Gets the value "[3, 4]" */
+2D_Arr[1][0]; /* Gets the value "3" */
+```
+
+You can set the value of an index of an array following this syntax: `name { "[" expression "]" } "=" expression ";"`
+
+Some examples are:
+
+```
+var arr = [4, 5, 6];
+arr[1] = 10; /* New array: [4, 10, 6] */
+
+var 2D_Arr = [[1, 2], [3, 4]];
+2D_Arr[1] = [30, 40]; /* New array: [[1, 2], [30, 40]] */
+2D_Arr[0][0] = 10; /* New array: [[10, 2], [30, 40]] (The array was modified twice, and the changes on the last line stand) */
+```
+
 ## Conditions
 
 A condition follows this syntax: `expression ( logic_operator expression )`.
@@ -26,7 +60,7 @@ The expression, must result in a boolean value. Some examples of a condition are
 
 ```
 value1 > value2
-value1 / value2 < value3
+( value1 / value2 ) < value3
 ( value1 < value2 ) && ( value1 > value3)
 ```
 
